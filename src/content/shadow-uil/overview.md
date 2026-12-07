@@ -3,7 +3,7 @@ title: "Shadow UIL"
 description: "Newton Prep’s practical study of interscholastic standards across academics, arts, and athletics."
 status: draft
 order: 3
-revised: "2026-12-05"
+revised: "2026-12-06"
 ---
 
 Shadow UIL is Newton Prep’s initiative to demonstrate how a home school association can put applicable University Interscholastic League (UIL) standards into practice, document its decisions, and openly identify differences. Robeson provides a home for the resulting research and public discussion.
@@ -25,6 +25,8 @@ Shadow UIL is a Newton Prep initiative. It is not UIL membership, endorsement, c
 The work distinguishes applicable external requirements from Newton Prep’s additional commitments. It will document material differences, transition provisions, and unresolved interpretations. It does not assert unqualified UIL compliance or make the broader proposed Interscholastic Standard an adopted policy.
 
 ## Transition disclosures
+
+Newton Prep began the Shadow UIL initiative after the 2026–2027 school year had started and much of our athletic scheduling was already complete. We have adjusted our operations while honoring existing commitments. For 2027–2028, we aim for the fullest feasible compliance with applicable UIL standards across academics, arts, and athletics. We will continue to identify and disclose differences.
 
 Newton Prep’s draft eligibility standard preserves these transitions:
 
