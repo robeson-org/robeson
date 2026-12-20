@@ -1,12 +1,20 @@
 ---
 title: "UIL conformance profile"
-description: "Newton Prep’s proposed adaptations of the UIL annual concussion acknowledgment and return-to-play forms."
+description: "Newton Prep’s temporary grade-level exception for athletics and proposed adaptations of two UIL concussion forms."
 status: draft
 order: 1
-revised: "2026-12-17"
+revised: "2026-12-20"
 ---
 
-This profile documents how Newton Prep applies University Interscholastic League (UIL) standards and where its procedures differ. These entries cover two concussion forms. The broader review remains in progress.
+This profile documents how Newton Prep applies University Interscholastic League (UIL) standards and where its procedures differ. The broader review remains in progress.
+
+## Athletic competition before seventh grade
+
+**2026–2027 transition.** Newton Prep uses [UIL’s seventh- and eighth-grade athletic rules](https://www.uiltexas.org/policy/constitution/elementary-junior-high/7-8-athletics) as its benchmark. For this school year, Section 7 of [Newton Prep’s eligibility standard](https://newtonprep.org/eligibility/) permits fifth- and sixth-graders to compete interscholastically where contest rules allow. This temporary departure applies to teams separate from those for grades 7–8.
+
+**December 20, 2026 revision.** [Section 7 of V2](https://newtonprep.org/policies/eligibility/v2/#2026-2027-athletic-competition-before-seventh-grade) extends the exception to fourth-graders who exceed the age limit for the recreational league Newton Prep designates for their sport. Students retain their fourth-grade status and graduation year. Team placement alone does not authorize competition. Newton Prep must clear each student, and each contest’s rules must permit participation.
+
+The exception ends after 2026–2027. Beginning in 2027–2028, Newton Prep limits interscholastic athletics to grades 7–12. The change does not affect elementary academic or arts competition. See [Shadow UIL](/shadow-uil/overview/) for the broader transition.
 
 ## Annual concussion acknowledgment
 
