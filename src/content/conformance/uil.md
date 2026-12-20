@@ -1,12 +1,20 @@
 ---
 title: "UIL conformance profile"
-description: "Newton Prep’s proposed adaptations of the UIL annual concussion acknowledgment and return-to-play forms."
+description: "Newton Prep’s temporary grade-level exception for athletics and proposed adaptations of two UIL concussion forms."
 status: draft
 order: 1
-revised: "2026-12-17"
+revised: "2026-12-20"
 ---
 
-This profile documents how Newton Prep applies University Interscholastic League (UIL) standards and where its procedures differ. These entries cover two concussion forms. The broader review remains in progress.
+This profile documents how Newton Prep applies University Interscholastic League (UIL) standards and where its procedures differ. The broader review remains in progress.
+
+## Athletic competition before seventh grade
+
+**2026–2027 transition.** Newton Prep uses [UIL’s seventh- and eighth-grade athletic rules](https://www.uiltexas.org/policy/constitution/elementary-junior-high/7-8-athletics) as its benchmark. For this school year, Section 7 of [Newton Prep’s eligibility standard](https://newtonprep.org/eligibility/) permits fifth- and sixth-graders to compete interscholastically where contest rules allow. This temporary departure applies to teams separate from those for grades 7–8.
+
+**Proposed revision to Section 7.** Newton Prep proposes to extend the exception to fourth-graders who exceed the age limit for the recreational league Newton Prep designates for their sport. A student would retain fourth-grade status and the same graduation year. Team placement alone would confer no right to compete. Newton Prep would still require clearance for the activity and compliance with each contest’s rules.
+
+The exception ends after 2026–2027. Beginning in 2027–2028, Newton Prep limits interscholastic athletics to grades 7–12. The change does not affect elementary academic or arts competition. See [Shadow UIL](/shadow-uil/overview/) for the broader transition.
 
 ## Annual concussion acknowledgment
 
