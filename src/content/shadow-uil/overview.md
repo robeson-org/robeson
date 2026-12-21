@@ -3,7 +3,7 @@ title: "Shadow UIL"
 description: "Newton Prep’s practical study of interscholastic standards across academics, arts, and athletics."
 status: draft
 order: 3
-revised: "2026-12-20"
+revised: "2026-12-21"
 ---
 
 Shadow UIL is Newton Prep’s initiative to demonstrate how a home school association can put applicable University Interscholastic League (UIL) standards into practice, document its decisions, and openly identify differences. Robeson provides a home for the resulting research and public discussion.
@@ -30,6 +30,7 @@ Newton Prep began the Shadow UIL initiative after the 2026–2027 school year ha
 
 Newton Prep’s eligibility standard provides for these transitions:
 
+- The [UIL conformance profile](/conformance/uil/#grade-designation-for-interscholastic-competition) explains how Newton Prep records competition grades and reviews eligibility when a student repeats a grade.
 - During 2026–2027, Newton Prep permits fifth- and sixth-grade interscholastic athletic participation where contest rules permit it. This is a temporary departure from UIL grade-level standards. The [UIL conformance profile](/conformance/uil/#athletic-competition-before-seventh-grade) describes the December 20, 2026 extension to fourth-graders who exceed their designated recreational league’s age limit. The exception ends after that school year.
 - Exclusive association affiliation across academics, arts, and athletics begins in 2027–2028. The standard preserves its 2026–2027 transition protection for students who represented another association in a different activity without advance notice of the restriction.
 - Revised academic eligibility requirements begin in 2027–2028. Newton Prep’s existing academic-standing provision continues during 2026–2027.
