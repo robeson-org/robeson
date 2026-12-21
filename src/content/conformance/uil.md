@@ -20,7 +20,7 @@ The exception ends after 2026–2027. Beginning in 2027–2028, Newton Prep limi
 
 Home school families may teach different subjects at different levels. Newton Prep generally records a grade for interscholastic competition without requiring the family to assign a single academic grade. When a student comes to Newton Prep in grades 7–12 after attending a traditional school, the student’s prior grade placement and enrollment history also matter.
 
-**2026–2027 exception.** Newton Prep has allowed a change in junior high competition grade without requiring the family to advance the student academically. The student may therefore have the same competition grade in consecutive school years. We disclose this practice because a competition designation alone does not establish compliance with [UIL’s junior high athletic rules](https://www.uiltexas.org/policy/constitution/elementary-junior-high/7-8-athletics).
+**2026–2027 exception.** Newton Prep permits students who are academically in sixth grade to move up to seventh grade for interscholastic competition. Students who compete at the seventh-grade level again the following year must meet the requirements for repeating that grade. We disclose this practice because a competition designation alone does not establish compliance with [UIL’s junior high athletic rules](https://www.uiltexas.org/policy/constitution/elementary-junior-high/7-8-athletics).
 
 Newton Prep reviews eligibility separately under [Section 7 of its eligibility standard](https://newtonprep.org/policies/eligibility/v2/). A change in designation does not restart the participation period or guarantee eligibility in a repeat year. The age limits, qualifying repeat conditions, and waiting periods still apply.
 
