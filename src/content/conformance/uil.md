@@ -10,9 +10,9 @@ This profile documents how Newton Prep applies University Interscholastic League
 
 ## Athletic competition before seventh grade
 
-**2026–2027 transition.** Newton Prep uses [UIL’s seventh- and eighth-grade athletic rules](https://www.uiltexas.org/policy/constitution/elementary-junior-high/7-8-athletics) as its benchmark. For this school year, Section 7 of [Newton Prep’s eligibility standard](https://newtonprep.org/eligibility/) permits fifth- and sixth-graders to compete interscholastically where contest rules allow. This temporary departure applies to teams separate from those for grades 7–8.
+**2026–2027 transition.** Newton Prep uses [UIL’s seventh- and eighth-grade athletic rules](https://www.uiltexas.org/policy/constitution/elementary-junior-high/7-8-athletics) as its benchmark. For this school year, Section 7 of [Newton Prep’s eligibility standard](https://newtonprep.org/eligibility/) permits fifth- and sixth-graders to compete interscholastically where contest rules allow. Newton Prep fields separate teams for competition in grades 5–6 and grades 7–8.
 
-**December 20, 2026 revision.** [Section 7 of V2](https://newtonprep.org/policies/eligibility/v2/#2026-2027-athletic-competition-before-seventh-grade) extends the exception to fourth-graders who exceed the age limit for the recreational league Newton Prep designates for their sport. Students retain their fourth-grade status and graduation year. Team placement alone does not authorize competition. Newton Prep must clear each student, and each contest’s rules must permit participation.
+**December 20, 2026 revision.** [Section 7 of V2](https://newtonprep.org/policies/eligibility/v2/#2026-2027-athletic-competition-before-seventh-grade) extends the exception to fourth-graders who exceed the age limit for the recreational league Newton Prep designates for their sport. These students retain their fourth-grade academic standing and graduation year. Team placement alone does not authorize competition. Newton Prep must clear each student, and each contest’s rules must permit participation.
 
 The exception ends after 2026–2027. Beginning in 2027–2028, Newton Prep limits interscholastic athletics to grades 7–12. The change does not affect elementary academic or arts competition. See [Shadow UIL](/shadow-uil/overview/) for the broader transition.
 
@@ -20,7 +20,9 @@ The exception ends after 2026–2027. Beginning in 2027–2028, Newton Prep limi
 
 Home school families may teach different subjects at different levels. Newton Prep generally records a grade for interscholastic competition without requiring the family to assign a single academic grade. When a student comes to Newton Prep in grades 7–12 after attending a traditional school, the student’s prior grade placement and enrollment history also matter.
 
-**2026–2027 exception.** Newton Prep permits students who are academically in sixth grade to move up to seventh grade for interscholastic competition. Students who compete at the seventh-grade level again the following year must meet the requirements for repeating that grade. We disclose this practice because a competition designation alone does not establish compliance with [UIL’s junior high athletic rules](https://www.uiltexas.org/policy/constitution/elementary-junior-high/7-8-athletics).
+**2026–2027 exception.** For interscholastic competition, Newton Prep permits students who are academically in sixth grade to compete at the seventh-grade level and students who are academically in fourth grade to compete at the fifth-grade level. For fourth-graders, the recreational league age limit described above still applies.
+
+Students who compete at the seventh-grade level again the following year must meet the requirements for repeating that grade. We disclose this practice because a competition designation alone does not establish compliance with [UIL’s junior high athletic rules](https://www.uiltexas.org/policy/constitution/elementary-junior-high/7-8-athletics).
 
 Newton Prep reviews eligibility separately under [Section 7 of its eligibility standard](https://newtonprep.org/policies/eligibility/v2/). A change in designation does not restart the participation period or guarantee eligibility in a repeat year. The age limits, qualifying repeat conditions, and waiting periods still apply.
 

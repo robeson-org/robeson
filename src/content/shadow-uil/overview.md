@@ -30,7 +30,7 @@ Newton Prep began the Shadow UIL initiative after the 2026–2027 school year ha
 
 Newton Prep’s eligibility standard provides for these transitions:
 
-- The [UIL conformance profile](/conformance/uil/#grade-designation-for-interscholastic-competition) explains the 2026–2027 exception allowing sixth-graders to move up to seventh grade for interscholastic competition and the eligibility rules for repeating seventh grade.
+- The [UIL conformance profile](/conformance/uil/#grade-designation-for-interscholastic-competition) explains the 2026–2027 exception for sixth-graders competing at the seventh-grade level and qualifying fourth-graders competing at the fifth-grade level. It also explains the rules for repeating seventh grade.
 - During 2026–2027, Newton Prep permits fifth- and sixth-grade interscholastic athletic participation where contest rules permit it. This is a temporary departure from UIL grade-level standards. The [UIL conformance profile](/conformance/uil/#athletic-competition-before-seventh-grade) describes the December 20, 2026 extension to fourth-graders who exceed their designated recreational league’s age limit. The exception ends after that school year.
 - Exclusive association affiliation across academics, arts, and athletics begins in 2027–2028. The standard preserves its 2026–2027 transition protection for students who represented another association in a different activity without advance notice of the restriction.
 - Revised academic eligibility requirements begin in 2027–2028. Newton Prep’s existing academic-standing provision continues during 2026–2027.
